@@ -5,10 +5,15 @@
 </p>
 ---
 🚀 About Me
+
 💻 I mainly develop Html Websites
+
 ⚙️ Interested in Gaming, Game Preservation
+
 🧠 Currently exploring CSS & Java Script
+
 🧩 Building personal tools and public services
+
 ---
 🧰 Tech Stack
 <p align="center">
@@ -18,11 +23,6 @@
 🔥 GitHub Streak
 <p align="center">
 <img src="https://streak-stats.demolab.com?user=Kroxion\&theme=tokyonight\&hide\_border=true"/>
-</p>
----
-📈 Activity Graph
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Kroxion\&theme=tokyo-night\&hide\_border=true"/>
 </p>
 ---
 💬 Contact
